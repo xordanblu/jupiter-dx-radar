@@ -1,0 +1,25 @@
+{
+  "name": "jupiter-dx-radar",
+  "version": "0.1.0",
+  "description": "A reproducible DX radar for Jupiter APIs and AI-agent onboarding.",
+  "type": "module",
+  "bin": {
+    "jupiter-dx-radar": "./src/jupiter-dx-radar.mjs"
+  },
+  "scripts": {
+    "scan": "node ./src/jupiter-dx-radar.mjs",
+    "report": "node ./src/render-report.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "jupiter",
+    "solana",
+    "developer-experience",
+    "api",
+    "ai-agents"
+  ],
+  "license": "MIT"
+}

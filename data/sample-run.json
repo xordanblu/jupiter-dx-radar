@@ -1,0 +1,1036 @@
+{
+  "tool": "jupiter-dx-radar",
+  "version": "0.1.0",
+  "startedAt": "2026-05-11T13:06:30.007Z",
+  "finishedAt": "2026-05-11T13:06:39.046Z",
+  "taker": "DjvXdNKP4vm74JiUcnXtgdRR3BvsZDZtHX55UqpPKSsY",
+  "docsChecked": [
+    "https://dev.jup.ag/docs/llms.txt",
+    "https://dev.jup.ag/docs/get-started",
+    "https://dev.jup.ag/docs/api-reference/swap/order"
+  ],
+  "probes": [
+    {
+      "id": "tokens-search-jup",
+      "label": "Tokens V2 search for JUP",
+      "url": "https://lite-api.jup.ag/tokens/v2/search?query=JUP",
+      "expect": "Array with verified JUP token metadata, organic score, liquidity, and audit fields.",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 310,
+      "bodyPreview": [
+        {
+          "id": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "name": "Jupiter",
+          "symbol": "JUP",
+          "icon": "https://static.jup.ag/jup/icon.png",
+          "decimals": 6,
+          "twitter": "https://twitter.com/JupiterExchange",
+          "website": "https://jup.ag",
+          "dev": "JUPhop9E8ZfdJ5FNHhxQt4uAih822Vs4QpqsWcewFbq",
+          "circSupply": 3320312968.08,
+          "totalSupply": 6862435199.403342,
+          "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "holderCount": 844049,
+          "fdv": 1747655587.1541529,
+          "mcap": 845583723.7297227,
+          "usdPrice": 0.2546698855977691,
+          "priceBlockId": 419046136,
+          "liquidity": 5465242.810527513,
+          "stats5m": {
+            "priceChange": 0.5544454866025079,
+            "holderChange": -0.006634245739570313,
+            "liquidityChange": 0.04059430925412226,
+            "volumeChange": -11.817975983892739,
+            "buyVolume": 26525.429831603797,
+            "sellVolume": 6513.038818170433,
+            "buyOrganicVolume": 21910.799784214647,
+            "sellOrganicVolume": 432.1832934806899,
+            "numBuys": 324,
+            "numSells": 365,
+            "numTraders": 187,
+            "numOrganicBuyers": 4,
+            "numNetBuyers": 21
+          },
+          "stats1h": {
+            "priceChange": -0.029309060300901017,
+            "holderChange": -0.008529582844165707,
+            "liquidityChange": -0.3258832770877239,
+            "volumeChange": 86.9840223100046,
+            "buyVolume": 1855077.3826648402,
+            "sellVolume": 1946861.5332144017,
+            "buyOrganicVolume": 26496.900213984827,
+            "sellOrganicVolume": 7319.428546498355,
+            "numBuys": 4176,
+            "numSells": 4594,
+            "numTraders": 880,
+            "numOrganicBuyers": 15,
+            "numNetBuyers": 121
+          },
+          "stats6h": {
+            "priceChange": -1.1192861721146818,
+            "holderChange": -0.012912274716344572,
+            "liquidityChange": -0.7868835822447369,
+            "volumeChange": 175.10065640442798,
+            "buyVolume": 7028203.1314843455,
+            "sellVolume": 6979727.586519339,
+            "buyOrganicVolume": 74222.90020757873,
+            "sellOrganicVolume": 32416.320514147832,
+            "numBuys": 17531,
+            "numSells": 18046,
+            "numTraders": 2925,
+            "numOrganicBuyers": 69,
+            "numNetBuyers": 495
+          },
+          "stats24h": {
+            "priceChange": 3.3864086706814804,
+            "holderChange": -0.028307875985445728,
+            "liquidityChange": 57.77748568947694,
+            "volumeChange": 132.59719810179024,
+            "buyVolume": 14161991.925921986,
+            "sellVolume": 13840540.075500617,
+            "buyOrganicVolume": 1138352.834855632,
+            "sellOrganicVolume": 1024550.7681006317,
+            "numBuys": 97015,
+            "numSells": 96692,
+            "numTraders": 9839,
+            "numOrganicBuyers": 353,
+            "numNetBuyers": 1983
+          },
+          "firstPool": {
+            "id": "2pspvjWWaf3dNgt3jsgSzFCNvMGPb7t8FrEYvLGjvcCe",
+            "createdAt": "2024-01-29T17:33:29Z"
+          },
+          "audit": {
+            "mintAuthorityDisabled": true,
+            "freezeAuthorityDisabled": true,
+            "topHoldersPercentage": 16.28284172800785,
+            "devMints": 1
+          },
+          "organicScore": 100,
+          "organicScoreLabel": "high",
+          "isVerified": true,
+          "tags": [
+            "birdeye-trending",
+            "community",
+            "moonshot-verified",
+            "strict",
+            "verified"
+          ],
+          "createdAt": "2024-06-07T10:56:42.584Z",
+          "updatedAt": "2026-05-11T13:06:28.536422188Z"
+        },
+        {
+          "id": "9BEcn9aPEmhSPbPQeFGjidRiEKki46fVQDyPpSQXPA2D",
+          "name": "jupiter lend USDC",
+          "symbol": "jlUSDC",
+          "icon": "https://cdn.instadapp.io/solana/tokens/icons/usdc.png",
+          "decimals": 6,
+          "dev": "HYbxGkNvEwvZ14RzJHPB9h3dWfXjxwAEhkyzJRHx1hBf",
+          "circSupply": 438318282.619042,
+          "totalSupply": 438318282.619042,
+          "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "mintAuthority": "5nmGjA4s7ATzpBQXC5RNceRpaJ7pYw2wKsNBWyuSAZV6",
+          "holderCount": 11742,
+          "fdv": 457014946.2112274,
+          "mcap": 457014946.2112274,
+          "usdPrice": 1.0426554500087677,
+          "priceBlockId": 419046064,
+          "liquidity": 457014946.2112274,
+          "stats5m": {
+            "priceChange": -0.002683023381008789,
+            "holderChange": -0.042564058908657526,
+            "liquidityChange": 0.029323690348524566,
+            "volumeChange": 121.30575761166283,
+            "buyVolume": 150193.13157415015,
+            "sellVolume": 3502.721058149765,
+            "buyOrganicVolume": 1013.6575472292077,
+            "sellOrganicVolume": 908.6791669131179,
+            "numBuys": 9,
+            "numSells": 31,
+            "numTraders": 10,
+            "numOrganicBuyers": 1,
+            "numNetBuyers": 4
+          },
+          "stats1h": {
+            "priceChange": -0.0032585539285689335,
+            "holderChange": 0.017035775127768313,
+            "liquidityChange": 0.14492443311973216,
+            "volumeChange": -11.853536877378842,
+            "buyVolume": 848125.3442366546,
+            "sellVolume": 199680.32241513312,
+            "buyOrganicVolume": 529105.1454277692,
+            "sellOrganicVolume": 133228.37938351522,
+            "numBuys": 51,
+            "numSells": 228,
+            "numTraders": 47,
+            "numOrganicBuyers": 5,
+            "numNetBuyers": 27
+          },
+          "stats6h": {
+            "priceChange": 0.009045855788946207,
+            "holderChange": -0.18701122067324039,
+            "liquidityChange": -0.6104611812881584,
+            "volumeChange": 149.75164554429543,
+            "buyVolume": 2274998.7247786624,
+            "sellVolume": 5123253.023482336,
+            "buyOrganicVolume": 1296343.8586113919,
+            "sellOrganicVolume": 4612068.238649268,
+            "numBuys": 390,
+            "numSells": 501,
+            "numTraders": 236,
+            "numOrganicBuyers": 25,
+            "numNetBuyers": 105
+          },
+          "stats24h": {
+            "priceChange": 0.0028937875040590034,
+            "holderChange": 0.1108363884389121,
+            "liquidityChange": -0.11045411278357464,
+            "volumeChange": 9.114620371406135,
+            "buyVolume": 82557199.83844337,
+            "sellVolume": 83069100.54517703,
+            "buyOrganicVolume": 7007830.88541867,
+            "sellOrganicVolume": 10361739.681612752,
+            "numBuys": 3189,
+            "numSells": 2737,
+            "numTraders": 697,
+            "numOrganicBuyers": 77,
+            "numNetBuyers": 336
+          },
+          "firstPool": {
+            "id": "GWSbFnbhACm2xH6MeUmEwtYUm4adgtksPBWDVJE1fykw",
+            "createdAt": "2025-08-15T13:02:42Z"
+          },
+          "apy": {
+            "jupEarn": 4.257917405244149
+          },
+          "audit": {
+            "freezeAuthorityDisabled": true,
+            "topHoldersPercentage": 53.356193008475,
+            "devBalancePercentage": 0.000022161405501861222,
+            "devMints": 12
+          },
+          "organicScore": 88.61011508086308,
+          "organicScoreLabel": "high",
+          "isVerified": true,
+          "tags": [
+            "jup-lend-earn",
+            "yb",
+            "community-assist",
+            "verified"
+          ],
+          "createdAt": "2025-07-25T13:18:02Z",
+          "updatedAt": "2026-05-11T13:06:20.221301403Z"
+        }
+      ],
+      "error": null,
+      "rateLimit": {},
+      "agentSignal": {
+        "hasFreshness": true,
+        "hasStructuredError": false,
+        "notes": [
+          "Top result: JUP (JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN)",
+          "Organic score: high"
+        ]
+      }
+    },
+    {
+      "id": "price-sol-jup",
+      "label": "Price V3 for SOL and JUP",
+      "url": "https://lite-api.jup.ag/price/v3?ids=So11111111111111111111111111111111111111112,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "expect": "Object keyed by mint, with USD price, liquidity, block id, and 24h change.",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 104,
+      "bodyPreview": {
+        "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+          "createdAt": "2024-06-07T10:56:42.584Z",
+          "liquidity": 5465242.810527513,
+          "usdPrice": 0.25446821040928613,
+          "blockId": 419046157,
+          "decimals": 6,
+          "priceChange24h": 3.304536118666563
+        },
+        "So11111111111111111111111111111111111111112": {
+          "createdAt": "2024-06-05T08:55:25.527Z",
+          "liquidity": 753442684.8383602,
+          "usdPrice": 95.15035929678396,
+          "blockId": 419046159,
+          "decimals": 9,
+          "priceChange24h": 2.037099763412318
+        }
+      },
+      "error": null,
+      "rateLimit": {},
+      "agentSignal": {
+        "hasFreshness": true,
+        "hasStructuredError": false,
+        "notes": [
+          "SOL price: $95.15",
+          "JUP price: $0.2545"
+        ]
+      }
+    },
+    {
+      "id": "ultra-order-sol-jup",
+      "label": "Ultra order quote preview",
+      "url": "https://lite-api.jup.ag/ultra/v1/order?inputMint=So11111111111111111111111111111111111111112&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=100000000&taker=DjvXdNKP4vm74JiUcnXtgdRR3BvsZDZtHX55UqpPKSsY",
+      "expect": "Quote data and a transaction preview or a structured insufficient-funds response.",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 425,
+      "bodyPreview": {
+        "swapType": "aggregator",
+        "inAmount": "100000000",
+        "outAmount": "37381921",
+        "otherAmountThreshold": "37041745",
+        "swapMode": "ExactIn",
+        "slippageBps": 91,
+        "priceImpactPct": "-0.0015219779008450321",
+        "routePlan": [
+          {
+            "percent": 100,
+            "bps": 10000,
+            "usdValue": 9.513430560044487,
+            "swapInfo": {
+              "ammKey": "8FnX3xo2yYw3EUE6w3nQA4GfXGS9wpK6oj3veJpbFzLo",
+              "label": "BisonFi",
+              "inputMint": "So11111111111111111111111111111111111111112",
+              "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "inAmount": "100000000",
+              "outAmount": "9517588"
+            }
+          },
+          {
+            "percent": 100,
+            "bps": 10000,
+            "usdValue": 9.513430560044487,
+            "swapInfo": {
+              "ammKey": "DynamicSwap11111111111111111111111111111112",
+              "label": "Dynamic Swap",
+              "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "inAmount": "9517588",
+              "outAmount": "37381921"
+            }
+          }
+        ],
+        "feeMint": "So11111111111111111111111111111111111111112",
+        "feeBps": 0,
+        "platformFee": {
+          "feeBps": 0,
+          "feeMint": "So11111111111111111111111111111111111111112"
+        },
+        "taker": "DjvXdNKP4vm74JiUcnXtgdRR3BvsZDZtHX55UqpPKSsY"
+      },
+      "error": null,
+      "rateLimit": {},
+      "agentSignal": {
+        "hasRoutePlan": true,
+        "hasStructuredError": true,
+        "ambiguousSuccess": true,
+        "notes": [
+          "HTTP 200 with mode=ultra, router=metis",
+          "Embedded error: Insufficient funds",
+          "Route legs: 2"
+        ]
+      }
+    },
+    {
+      "id": "metis-v1-quote-sol-jup",
+      "label": "Metis v1 quote baseline",
+      "url": "https://api.jup.ag/swap/v1/quote?inputMint=So11111111111111111111111111111111111111112&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=100000000",
+      "expect": "A legacy quote route for comparison with newer docs.",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 173,
+      "bodyPreview": {
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "inAmount": "100000000",
+        "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "outAmount": "37390003",
+        "otherAmountThreshold": "37203053",
+        "swapMode": "ExactIn",
+        "slippageBps": 50,
+        "platformFee": null,
+        "priceImpactPct": "0",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "8VCQDXXksFJruJFRfNgwHfA4UkwgESE6pCVaZwmP37hY",
+              "label": "Riptide",
+              "inputMint": "So11111111111111111111111111111111111111112",
+              "outputMint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+              "inAmount": "100000000",
+              "outAmount": "9528420",
+              "updateContextSlot": "419046170"
+            },
+            "percent": 100,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+              "label": "Raydium CLMM",
+              "inputMint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+              "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "inAmount": "9528420",
+              "outAmount": "9519358",
+              "updateContextSlot": "419046130"
+            },
+            "percent": 100,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "Drx7X5bUajSPY6m5f2QhD2CK8c3RBMKgueSpZgCgUzkP",
+              "label": "TesseraV",
+              "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "inAmount": "9519358",
+              "outAmount": "37390003",
+              "updateContextSlot": "419046170"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 419046170,
+        "timeTaken": 0.014803323
+      },
+      "error": null,
+      "rateLimit": {
+        "x-ratelimit-remaining": "4",
+        "x-ratelimit-reset": "1778504804"
+      },
+      "agentSignal": {
+        "hasRoutePlan": true,
+        "hasStructuredError": false,
+        "notes": [
+          "outAmount: 37390003",
+          "timeTaken: 0.014803323"
+        ]
+      }
+    },
+    {
+      "id": "swap-v2-order-keyless",
+      "label": "Swap V2 order without API key",
+      "url": "https://api.jup.ag/swap/v2/order?inputMint=So11111111111111111111111111111111111111112&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=100000000&taker=DjvXdNKP4vm74JiUcnXtgdRR3BvsZDZtHX55UqpPKSsY",
+      "expect": "A quote preview, auth guidance, or a structured insufficient-funds response that agents can classify.",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 440,
+      "bodyPreview": {
+        "swapType": "aggregator",
+        "router": "metis",
+        "guaranteedPrice": false,
+        "requestId": "019e1725-8830-7185-b0cf-43816abbee56",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "inAmount": "100000000",
+        "outAmount": "37379033",
+        "otherAmountThreshold": "37038883",
+        "swapMode": "ExactIn",
+        "slippageBps": 91,
+        "priceImpactPct": "-0.0015208277726840292"
+      },
+      "error": null,
+      "rateLimit": {
+        "x-ratelimit-remaining": "3",
+        "x-ratelimit-reset": "1778504804"
+      },
+      "agentSignal": {
+        "hasRoutePlan": true,
+        "hasStructuredError": true,
+        "docRuntimeMismatch": true,
+        "ambiguousSuccess": true,
+        "notes": [
+          "Status: 200",
+          "Message: Insufficient funds",
+          "Route legs: 3"
+        ]
+      }
+    },
+    {
+      "id": "wrong-usdc-mint-footgun",
+      "label": "USDC mint mismatch footgun",
+      "url": "https://api.jup.ag/swap/v1/quote?inputMint=So11111111111111111111111111111111111111112&outputMint=EPjFWdd5AufqSSqeM2qQGPfwT8GJeGd7E7H72B47J2Ug&amount=100000000",
+      "expect": "Structured error showing the mint is not tradable.",
+      "ok": true,
+      "status": 400,
+      "latencyMs": 75,
+      "bodyPreview": {
+        "error": "The token EPjFWdd5AufqSSqeM2qQGPfwT8GJeGd7E7H72B47J2Ug is not tradable",
+        "errorCode": "TOKEN_NOT_TRADABLE"
+      },
+      "error": null,
+      "rateLimit": {
+        "x-ratelimit-remaining": "2",
+        "x-ratelimit-reset": "1778504804"
+      },
+      "agentSignal": {
+        "hasStructuredError": true,
+        "notes": [
+          "errorCode: TOKEN_NOT_TRADABLE",
+          "This catches a real copy/paste hazard: the old-looking USDC mint differs from the currently tradable one in docs."
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "total": 29,
+    "max": 48,
+    "percentage": 60,
+    "grade": "D",
+    "probes": [
+      {
+        "id": "tokens-search-jup",
+        "label": "Tokens V2 search for JUP",
+        "url": "https://lite-api.jup.ag/tokens/v2/search?query=JUP",
+        "expect": "Array with verified JUP token metadata, organic score, liquidity, and audit fields.",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 310,
+        "bodyPreview": [
+          {
+            "id": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+            "name": "Jupiter",
+            "symbol": "JUP",
+            "icon": "https://static.jup.ag/jup/icon.png",
+            "decimals": 6,
+            "twitter": "https://twitter.com/JupiterExchange",
+            "website": "https://jup.ag",
+            "dev": "JUPhop9E8ZfdJ5FNHhxQt4uAih822Vs4QpqsWcewFbq",
+            "circSupply": 3320312968.08,
+            "totalSupply": 6862435199.403342,
+            "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "holderCount": 844049,
+            "fdv": 1747655587.1541529,
+            "mcap": 845583723.7297227,
+            "usdPrice": 0.2546698855977691,
+            "priceBlockId": 419046136,
+            "liquidity": 5465242.810527513,
+            "stats5m": {
+              "priceChange": 0.5544454866025079,
+              "holderChange": -0.006634245739570313,
+              "liquidityChange": 0.04059430925412226,
+              "volumeChange": -11.817975983892739,
+              "buyVolume": 26525.429831603797,
+              "sellVolume": 6513.038818170433,
+              "buyOrganicVolume": 21910.799784214647,
+              "sellOrganicVolume": 432.1832934806899,
+              "numBuys": 324,
+              "numSells": 365,
+              "numTraders": 187,
+              "numOrganicBuyers": 4,
+              "numNetBuyers": 21
+            },
+            "stats1h": {
+              "priceChange": -0.029309060300901017,
+              "holderChange": -0.008529582844165707,
+              "liquidityChange": -0.3258832770877239,
+              "volumeChange": 86.9840223100046,
+              "buyVolume": 1855077.3826648402,
+              "sellVolume": 1946861.5332144017,
+              "buyOrganicVolume": 26496.900213984827,
+              "sellOrganicVolume": 7319.428546498355,
+              "numBuys": 4176,
+              "numSells": 4594,
+              "numTraders": 880,
+              "numOrganicBuyers": 15,
+              "numNetBuyers": 121
+            },
+            "stats6h": {
+              "priceChange": -1.1192861721146818,
+              "holderChange": -0.012912274716344572,
+              "liquidityChange": -0.7868835822447369,
+              "volumeChange": 175.10065640442798,
+              "buyVolume": 7028203.1314843455,
+              "sellVolume": 6979727.586519339,
+              "buyOrganicVolume": 74222.90020757873,
+              "sellOrganicVolume": 32416.320514147832,
+              "numBuys": 17531,
+              "numSells": 18046,
+              "numTraders": 2925,
+              "numOrganicBuyers": 69,
+              "numNetBuyers": 495
+            },
+            "stats24h": {
+              "priceChange": 3.3864086706814804,
+              "holderChange": -0.028307875985445728,
+              "liquidityChange": 57.77748568947694,
+              "volumeChange": 132.59719810179024,
+              "buyVolume": 14161991.925921986,
+              "sellVolume": 13840540.075500617,
+              "buyOrganicVolume": 1138352.834855632,
+              "sellOrganicVolume": 1024550.7681006317,
+              "numBuys": 97015,
+              "numSells": 96692,
+              "numTraders": 9839,
+              "numOrganicBuyers": 353,
+              "numNetBuyers": 1983
+            },
+            "firstPool": {
+              "id": "2pspvjWWaf3dNgt3jsgSzFCNvMGPb7t8FrEYvLGjvcCe",
+              "createdAt": "2024-01-29T17:33:29Z"
+            },
+            "audit": {
+              "mintAuthorityDisabled": true,
+              "freezeAuthorityDisabled": true,
+              "topHoldersPercentage": 16.28284172800785,
+              "devMints": 1
+            },
+            "organicScore": 100,
+            "organicScoreLabel": "high",
+            "isVerified": true,
+            "tags": [
+              "birdeye-trending",
+              "community",
+              "moonshot-verified",
+              "strict",
+              "verified"
+            ],
+            "createdAt": "2024-06-07T10:56:42.584Z",
+            "updatedAt": "2026-05-11T13:06:28.536422188Z"
+          },
+          {
+            "id": "9BEcn9aPEmhSPbPQeFGjidRiEKki46fVQDyPpSQXPA2D",
+            "name": "jupiter lend USDC",
+            "symbol": "jlUSDC",
+            "icon": "https://cdn.instadapp.io/solana/tokens/icons/usdc.png",
+            "decimals": 6,
+            "dev": "HYbxGkNvEwvZ14RzJHPB9h3dWfXjxwAEhkyzJRHx1hBf",
+            "circSupply": 438318282.619042,
+            "totalSupply": 438318282.619042,
+            "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "mintAuthority": "5nmGjA4s7ATzpBQXC5RNceRpaJ7pYw2wKsNBWyuSAZV6",
+            "holderCount": 11742,
+            "fdv": 457014946.2112274,
+            "mcap": 457014946.2112274,
+            "usdPrice": 1.0426554500087677,
+            "priceBlockId": 419046064,
+            "liquidity": 457014946.2112274,
+            "stats5m": {
+              "priceChange": -0.002683023381008789,
+              "holderChange": -0.042564058908657526,
+              "liquidityChange": 0.029323690348524566,
+              "volumeChange": 121.30575761166283,
+              "buyVolume": 150193.13157415015,
+              "sellVolume": 3502.721058149765,
+              "buyOrganicVolume": 1013.6575472292077,
+              "sellOrganicVolume": 908.6791669131179,
+              "numBuys": 9,
+              "numSells": 31,
+              "numTraders": 10,
+              "numOrganicBuyers": 1,
+              "numNetBuyers": 4
+            },
+            "stats1h": {
+              "priceChange": -0.0032585539285689335,
+              "holderChange": 0.017035775127768313,
+              "liquidityChange": 0.14492443311973216,
+              "volumeChange": -11.853536877378842,
+              "buyVolume": 848125.3442366546,
+              "sellVolume": 199680.32241513312,
+              "buyOrganicVolume": 529105.1454277692,
+              "sellOrganicVolume": 133228.37938351522,
+              "numBuys": 51,
+              "numSells": 228,
+              "numTraders": 47,
+              "numOrganicBuyers": 5,
+              "numNetBuyers": 27
+            },
+            "stats6h": {
+              "priceChange": 0.009045855788946207,
+              "holderChange": -0.18701122067324039,
+              "liquidityChange": -0.6104611812881584,
+              "volumeChange": 149.75164554429543,
+              "buyVolume": 2274998.7247786624,
+              "sellVolume": 5123253.023482336,
+              "buyOrganicVolume": 1296343.8586113919,
+              "sellOrganicVolume": 4612068.238649268,
+              "numBuys": 390,
+              "numSells": 501,
+              "numTraders": 236,
+              "numOrganicBuyers": 25,
+              "numNetBuyers": 105
+            },
+            "stats24h": {
+              "priceChange": 0.0028937875040590034,
+              "holderChange": 0.1108363884389121,
+              "liquidityChange": -0.11045411278357464,
+              "volumeChange": 9.114620371406135,
+              "buyVolume": 82557199.83844337,
+              "sellVolume": 83069100.54517703,
+              "buyOrganicVolume": 7007830.88541867,
+              "sellOrganicVolume": 10361739.681612752,
+              "numBuys": 3189,
+              "numSells": 2737,
+              "numTraders": 697,
+              "numOrganicBuyers": 77,
+              "numNetBuyers": 336
+            },
+            "firstPool": {
+              "id": "GWSbFnbhACm2xH6MeUmEwtYUm4adgtksPBWDVJE1fykw",
+              "createdAt": "2025-08-15T13:02:42Z"
+            },
+            "apy": {
+              "jupEarn": 4.257917405244149
+            },
+            "audit": {
+              "freezeAuthorityDisabled": true,
+              "topHoldersPercentage": 53.356193008475,
+              "devBalancePercentage": 0.000022161405501861222,
+              "devMints": 12
+            },
+            "organicScore": 88.61011508086308,
+            "organicScoreLabel": "high",
+            "isVerified": true,
+            "tags": [
+              "jup-lend-earn",
+              "yb",
+              "community-assist",
+              "verified"
+            ],
+            "createdAt": "2025-07-25T13:18:02Z",
+            "updatedAt": "2026-05-11T13:06:20.221301403Z"
+          }
+        ],
+        "error": null,
+        "rateLimit": {},
+        "agentSignal": {
+          "hasFreshness": true,
+          "hasStructuredError": false,
+          "notes": [
+            "Top result: JUP (JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN)",
+            "Organic score: high"
+          ]
+        },
+        "score": 5,
+        "classification": "success"
+      },
+      {
+        "id": "price-sol-jup",
+        "label": "Price V3 for SOL and JUP",
+        "url": "https://lite-api.jup.ag/price/v3?ids=So11111111111111111111111111111111111111112,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "expect": "Object keyed by mint, with USD price, liquidity, block id, and 24h change.",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 104,
+        "bodyPreview": {
+          "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN": {
+            "createdAt": "2024-06-07T10:56:42.584Z",
+            "liquidity": 5465242.810527513,
+            "usdPrice": 0.25446821040928613,
+            "blockId": 419046157,
+            "decimals": 6,
+            "priceChange24h": 3.304536118666563
+          },
+          "So11111111111111111111111111111111111111112": {
+            "createdAt": "2024-06-05T08:55:25.527Z",
+            "liquidity": 753442684.8383602,
+            "usdPrice": 95.15035929678396,
+            "blockId": 419046159,
+            "decimals": 9,
+            "priceChange24h": 2.037099763412318
+          }
+        },
+        "error": null,
+        "rateLimit": {},
+        "agentSignal": {
+          "hasFreshness": true,
+          "hasStructuredError": false,
+          "notes": [
+            "SOL price: $95.15",
+            "JUP price: $0.2545"
+          ]
+        },
+        "score": 6,
+        "classification": "success"
+      },
+      {
+        "id": "ultra-order-sol-jup",
+        "label": "Ultra order quote preview",
+        "url": "https://lite-api.jup.ag/ultra/v1/order?inputMint=So11111111111111111111111111111111111111112&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=100000000&taker=DjvXdNKP4vm74JiUcnXtgdRR3BvsZDZtHX55UqpPKSsY",
+        "expect": "Quote data and a transaction preview or a structured insufficient-funds response.",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 425,
+        "bodyPreview": {
+          "swapType": "aggregator",
+          "inAmount": "100000000",
+          "outAmount": "37381921",
+          "otherAmountThreshold": "37041745",
+          "swapMode": "ExactIn",
+          "slippageBps": 91,
+          "priceImpactPct": "-0.0015219779008450321",
+          "routePlan": [
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 9.513430560044487,
+              "swapInfo": {
+                "ammKey": "8FnX3xo2yYw3EUE6w3nQA4GfXGS9wpK6oj3veJpbFzLo",
+                "label": "BisonFi",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "inAmount": "100000000",
+                "outAmount": "9517588"
+              }
+            },
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 9.513430560044487,
+              "swapInfo": {
+                "ammKey": "DynamicSwap11111111111111111111111111111112",
+                "label": "Dynamic Swap",
+                "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+                "inAmount": "9517588",
+                "outAmount": "37381921"
+              }
+            }
+          ],
+          "feeMint": "So11111111111111111111111111111111111111112",
+          "feeBps": 0,
+          "platformFee": {
+            "feeBps": 0,
+            "feeMint": "So11111111111111111111111111111111111111112"
+          },
+          "taker": "DjvXdNKP4vm74JiUcnXtgdRR3BvsZDZtHX55UqpPKSsY"
+        },
+        "error": null,
+        "rateLimit": {},
+        "agentSignal": {
+          "hasRoutePlan": true,
+          "hasStructuredError": true,
+          "ambiguousSuccess": true,
+          "notes": [
+            "HTTP 200 with mode=ultra, router=metis",
+            "Embedded error: Insufficient funds",
+            "Route legs: 2"
+          ]
+        },
+        "score": 5,
+        "classification": "success"
+      },
+      {
+        "id": "metis-v1-quote-sol-jup",
+        "label": "Metis v1 quote baseline",
+        "url": "https://api.jup.ag/swap/v1/quote?inputMint=So11111111111111111111111111111111111111112&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=100000000",
+        "expect": "A legacy quote route for comparison with newer docs.",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 173,
+        "bodyPreview": {
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "inAmount": "100000000",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "outAmount": "37390003",
+          "otherAmountThreshold": "37203053",
+          "swapMode": "ExactIn",
+          "slippageBps": 50,
+          "platformFee": null,
+          "priceImpactPct": "0",
+          "routePlan": [
+            {
+              "swapInfo": {
+                "ammKey": "8VCQDXXksFJruJFRfNgwHfA4UkwgESE6pCVaZwmP37hY",
+                "label": "Riptide",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+                "inAmount": "100000000",
+                "outAmount": "9528420",
+                "updateContextSlot": "419046170"
+              },
+              "percent": 100,
+              "bps": null
+            },
+            {
+              "swapInfo": {
+                "ammKey": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+                "label": "Raydium CLMM",
+                "inputMint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+                "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "inAmount": "9528420",
+                "outAmount": "9519358",
+                "updateContextSlot": "419046130"
+              },
+              "percent": 100,
+              "bps": null
+            },
+            {
+              "swapInfo": {
+                "ammKey": "Drx7X5bUajSPY6m5f2QhD2CK8c3RBMKgueSpZgCgUzkP",
+                "label": "TesseraV",
+                "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+                "inAmount": "9519358",
+                "outAmount": "37390003",
+                "updateContextSlot": "419046170"
+              },
+              "percent": 100,
+              "bps": null
+            }
+          ],
+          "contextSlot": 419046170,
+          "timeTaken": 0.014803323
+        },
+        "error": null,
+        "rateLimit": {
+          "x-ratelimit-remaining": "4",
+          "x-ratelimit-reset": "1778504804"
+        },
+        "agentSignal": {
+          "hasRoutePlan": true,
+          "hasStructuredError": false,
+          "notes": [
+            "outAmount: 37390003",
+            "timeTaken: 0.014803323"
+          ]
+        },
+        "score": 6,
+        "classification": "success"
+      },
+      {
+        "id": "swap-v2-order-keyless",
+        "label": "Swap V2 order without API key",
+        "url": "https://api.jup.ag/swap/v2/order?inputMint=So11111111111111111111111111111111111111112&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=100000000&taker=DjvXdNKP4vm74JiUcnXtgdRR3BvsZDZtHX55UqpPKSsY",
+        "expect": "A quote preview, auth guidance, or a structured insufficient-funds response that agents can classify.",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 440,
+        "bodyPreview": {
+          "swapType": "aggregator",
+          "router": "metis",
+          "guaranteedPrice": false,
+          "requestId": "019e1725-8830-7185-b0cf-43816abbee56",
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "inAmount": "100000000",
+          "outAmount": "37379033",
+          "otherAmountThreshold": "37038883",
+          "swapMode": "ExactIn",
+          "slippageBps": 91,
+          "priceImpactPct": "-0.0015208277726840292"
+        },
+        "error": null,
+        "rateLimit": {
+          "x-ratelimit-remaining": "3",
+          "x-ratelimit-reset": "1778504804"
+        },
+        "agentSignal": {
+          "hasRoutePlan": true,
+          "hasStructuredError": true,
+          "docRuntimeMismatch": true,
+          "ambiguousSuccess": true,
+          "notes": [
+            "Status: 200",
+            "Message: Insufficient funds",
+            "Route legs: 3"
+          ]
+        },
+        "score": 3,
+        "classification": "success"
+      },
+      {
+        "id": "wrong-usdc-mint-footgun",
+        "label": "USDC mint mismatch footgun",
+        "url": "https://api.jup.ag/swap/v1/quote?inputMint=So11111111111111111111111111111111111111112&outputMint=EPjFWdd5AufqSSqeM2qQGPfwT8GJeGd7E7H72B47J2Ug&amount=100000000",
+        "expect": "Structured error showing the mint is not tradable.",
+        "ok": true,
+        "status": 400,
+        "latencyMs": 75,
+        "bodyPreview": {
+          "error": "The token EPjFWdd5AufqSSqeM2qQGPfwT8GJeGd7E7H72B47J2Ug is not tradable",
+          "errorCode": "TOKEN_NOT_TRADABLE"
+        },
+        "error": null,
+        "rateLimit": {
+          "x-ratelimit-remaining": "2",
+          "x-ratelimit-reset": "1778504804"
+        },
+        "agentSignal": {
+          "hasStructuredError": true,
+          "notes": [
+            "errorCode: TOKEN_NOT_TRADABLE",
+            "This catches a real copy/paste hazard: the old-looking USDC mint differs from the currently tradable one in docs."
+          ]
+        },
+        "score": 4,
+        "classification": "client_error"
+      }
+    ],
+    "issues": [
+      {
+        "id": "swap-v2-order-keyless",
+        "label": "Swap V2 order without API key",
+        "url": "https://api.jup.ag/swap/v2/order?inputMint=So11111111111111111111111111111111111111112&outputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&amount=100000000&taker=DjvXdNKP4vm74JiUcnXtgdRR3BvsZDZtHX55UqpPKSsY",
+        "expect": "A quote preview, auth guidance, or a structured insufficient-funds response that agents can classify.",
+        "ok": true,
+        "status": 200,
+        "latencyMs": 440,
+        "bodyPreview": {
+          "swapType": "aggregator",
+          "router": "metis",
+          "guaranteedPrice": false,
+          "requestId": "019e1725-8830-7185-b0cf-43816abbee56",
+          "inputMint": "So11111111111111111111111111111111111111112",
+          "outputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "inAmount": "100000000",
+          "outAmount": "37379033",
+          "otherAmountThreshold": "37038883",
+          "swapMode": "ExactIn",
+          "slippageBps": 91,
+          "priceImpactPct": "-0.0015208277726840292"
+        },
+        "error": null,
+        "rateLimit": {
+          "x-ratelimit-remaining": "3",
+          "x-ratelimit-reset": "1778504804"
+        },
+        "agentSignal": {
+          "hasRoutePlan": true,
+          "hasStructuredError": true,
+          "docRuntimeMismatch": true,
+          "ambiguousSuccess": true,
+          "notes": [
+            "Status: 200",
+            "Message: Insufficient funds",
+            "Route legs: 3"
+          ]
+        },
+        "score": 3,
+        "classification": "success"
+      },
+      {
+        "id": "wrong-usdc-mint-footgun",
+        "label": "USDC mint mismatch footgun",
+        "url": "https://api.jup.ag/swap/v1/quote?inputMint=So11111111111111111111111111111111111111112&outputMint=EPjFWdd5AufqSSqeM2qQGPfwT8GJeGd7E7H72B47J2Ug&amount=100000000",
+        "expect": "Structured error showing the mint is not tradable.",
+        "ok": true,
+        "status": 400,
+        "latencyMs": 75,
+        "bodyPreview": {
+          "error": "The token EPjFWdd5AufqSSqeM2qQGPfwT8GJeGd7E7H72B47J2Ug is not tradable",
+          "errorCode": "TOKEN_NOT_TRADABLE"
+        },
+        "error": null,
+        "rateLimit": {
+          "x-ratelimit-remaining": "2",
+          "x-ratelimit-reset": "1778504804"
+        },
+        "agentSignal": {
+          "hasStructuredError": true,
+          "notes": [
+            "errorCode: TOKEN_NOT_TRADABLE",
+            "This catches a real copy/paste hazard: the old-looking USDC mint differs from the currently tradable one in docs."
+          ]
+        },
+        "score": 4,
+        "classification": "client_error"
+      }
+    ]
+  }
+}
