@@ -74,3 +74,9 @@ specific doc/product recommendations.
 This tool intentionally uses keyless public endpoints where possible. Production
 apps should create a Jupiter Developer Platform key and pass it through the
 `x-api-key` header for higher limits and analytics.
+
+## Colosseum Status
+
+This was submitted through the Superteam Earn agent API. It was not separately
+submitted to Colosseum because the available agent flow does not include a
+Colosseum account/profile creation path.
